@@ -27,10 +27,33 @@ main {
   text-align: center;
 }
 
-.banana {
+.fruit-drawing {
+  position: relative;
   width: min(72vw, 360px);
+  height: 260px;
+  display: grid;
+  place-items: center;
+}
+
+.apple,
+.banana {
+  position: absolute;
   height: auto;
   filter: drop-shadow(0 18px 24px rgb(0 0 0 / 35%));
+}
+
+.apple {
+  width: 55%;
+  left: 3%;
+  bottom: 0;
+  z-index: 1;
+}
+
+.banana {
+  width: min(72vw, 360px);
+  right: 0;
+  bottom: 0;
+  z-index: 2;
 }
 
 h1 {
